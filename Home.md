@@ -1,1 +1,1 @@
-Welcome to the gitbucket-explorer-plugin wiki!
+[Plugin asset extension point](Plugin-asset-extension-point)
